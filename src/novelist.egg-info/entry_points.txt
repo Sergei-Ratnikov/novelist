@@ -1,0 +1,2 @@
+[console_scripts]
+novelist = novelist.__main__:main

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: novelist
+Version: 0.1.0
+Summary: Библиотека писателя: рукопись, персонажи, хронология, графы
+Requires-Python: >=3.11
+Requires-Dist: PySide6>=6.6
+Requires-Dist: SQLAlchemy>=2.0
+Requires-Dist: alembic>=1.13
+Requires-Dist: python-docx>=1.1
